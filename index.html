@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <title>Lexique</title>
+
+  <!-- Palais-Bourbon–adjacent typography -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display+SC:wght@400;600&family=Cormorant+Garamond:ital@0;1&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <main class="app">
+
+    <!-- Title -->
+   <h1 class="title">
+  <span class="wordmark">
+    <span class="emblem">⚜</span>
+    LEXIQUE
+  </span>
+</h1>
+
+
+
+    <!-- Subtitle -->
+    <p class="subtitle">
+      Clarity of language, without excess.
+    </p>
+
+    <!-- Search -->
+    <div class="search-box">
+      <input 
+        type="text"
+        id="wordInput"
+        placeholder="Enter an English word…"
+        autocomplete="off"
+      />
+      <button id="searchBtn">Search</button>
+    </div>
+
+    <!-- Result -->
+    <section id="result" class="result hidden"></section>
+
+    <!-- About -->
+    <div class="about">
+      <strong>Lexique</strong> is a considered dictionary — designed for those who
+      value precision in language. It presents meaning, usage, and pronunciation
+      with restraint, favouring clarity over ornamentation.
+    </div>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
